@@ -122,7 +122,7 @@ python main.py
 
 ### 3️⃣ Run Streamlit dashboard
 
-streamlit run app/app.py
+https://retail-sales-forecasting-inventory-optimization-system-brj8sur.streamlit.app/
 
 ---
 
@@ -176,7 +176,7 @@ Example:
 
 **Ananya Pradhan**
 BTech IT Student
-Aspiring Data Analyst / Data Scientist
+Aspiring Data Analyst 
 
 ---
 
